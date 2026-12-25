@@ -1,0 +1,3573 @@
+{
+  "schema": "pdf-layout-builder/docling-extraction/v1",
+  "extraction": {
+    "engine": "docling",
+    "version": "2.145.0",
+    "status": "success",
+    "errors": [],
+    "force_full_page_ocr": false,
+    "complete_conversion": true
+  },
+  "audit": {
+    "source_page_count": 1,
+    "docling_page_count": 1,
+    "page_count_matches": true,
+    "native_pdf_word_count": 0
+  },
+  "document": {
+    "schema_name": "DoclingDocument",
+    "version": "1.10.0",
+    "name": "sample-policy",
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 630056176904663488,
+      "filename": "sample-policy.png"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/tables/0"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/tables/1"
+        },
+        {
+          "$ref": "#/tables/2"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/tables/3"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/tables/4"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/tables/5"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 64.61391131083171,
+              "t": 1704.2541669209797,
+              "r": 777.2772623697916,
+              "b": 1658.4833323160808,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              41
+            ]
+          }
+        ],
+        "orig": "Example General Insurance Company Limited",
+        "text": "Example General Insurance Company Limited",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 66.42086728413899,
+              "t": 1648.977086385091,
+              "r": 734.2716878255209,
+              "b": 1618.3458353678386,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              47
+            ]
+          }
+        ],
+        "orig": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "text": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 65.6980848312378,
+              "t": 1608.8395894368489,
+              "r": 549.9622395833333,
+              "b": 1547.2250061035156,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              79
+            ]
+          }
+        ],
+        "orig": "Private Car Package Policy SPECIMEN - fictional data for software demonstration",
+        "text": "Private Car Package Policy SPECIMEN - fictional data for software demonstration"
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 67.91028213500977,
+              "t": 1521.0,
+              "r": 215.38054402669272,
+              "b": 1494.0,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              14
+            ]
+          }
+        ],
+        "orig": "Policy Details",
+        "text": "Policy Details",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 69.0403226216634,
+              "t": 1316.2161458333333,
+              "r": 232.89617919921875,
+              "b": 1291.46875,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              15
+            ]
+          }
+        ],
+        "orig": "Insured Details",
+        "text": "Insured Details",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 68.4753023783366,
+              "t": 1091.2142855326333,
+              "r": 389.97178141276044,
+              "b": 1065.40625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              30
+            ]
+          }
+        ],
+        "orig": "Particulars of Insured Vehicle",
+        "text": "Particulars of Insured Vehicle",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 67.91028213500977,
+              "t": 840.125,
+              "r": 306.913818359375,
+              "b": 813.6875,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              19
+            ]
+          }
+        ],
+        "orig": "Schedule of Premium",
+        "text": "Schedule of Premium",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 66.91733868916829,
+              "t": 636.1614583333333,
+              "r": 250.14717610677084,
+              "b": 607.7552083333333,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              15
+            ]
+          }
+        ],
+        "orig": "Nominee Details",
+        "text": "Nominee Details",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/8",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 66.29989910125732,
+              "t": 529.3156255086262,
+              "r": 296.31551106770837,
+              "b": 499.8906275431316,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              21
+            ]
+          }
+        ],
+        "orig": "Limitations as to Use",
+        "text": "Limitations as to Use",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/9",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 65.94657230377197,
+              "t": 494.2062530517578,
+              "r": 755.993408203125,
+              "b": 433.3500061035156,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              147
+            ]
+          }
+        ],
+        "orig": "The policy covers use of the vehicle for any purpose other than hire or reward, carriage of goods, organised racing, pace making and speed testing.",
+        "text": "The policy covers use of the vehicle for any purpose other than hire or reward, carriage of goods, organised racing, pace making and speed testing."
+      }
+    ],
+    "pictures": [],
+    "tables": [
+      {
+        "self_ref": "#/tables/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 69.2099838256836,
+              "t": 1487.0430603027344,
+              "r": 1170.605224609375,
+              "b": 1341.968994140625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 78.08064524332683,
+                "t": 280.8125,
+                "r": 166.22379557291669,
+                "b": 306.125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Policy No",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.6088663736979,
+                "t": 281.375,
+                "r": 501.8457845052083,
+                "b": 303.3125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "DEMO/2025/000123",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 627.8452555338541,
+                "t": 280.8125,
+                "r": 779.2706705729166,
+                "b": 305.0,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Policy Issued On",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.3734537760416,
+                "t": 281.9375,
+                "r": 969.117431640625,
+                "b": 303.3125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "01/04/2025",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 79.21068572998047,
+                "t": 329.75,
+                "r": 189.38961791992188,
+                "b": 351.6875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Period From",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.6088663736979,
+                "t": 330.3125,
+                "r": 418.7878011067708,
+                "b": 351.125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "01/04/2025",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.9753011067709,
+                "t": 330.3125,
+                "r": 719.3785400390625,
+                "b": 351.125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Period To",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.3734537760416,
+                "t": 329.75,
+                "r": 969.117431640625,
+                "b": 351.125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "31/03/2026",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 77.515625,
+                "t": 377.5625,
+                "r": 114.80695597330728,
+                "b": 399.5,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "UIN",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.6088663736979,
+                "t": 377.5625,
+                "r": 511.4511311848958,
+                "b": 398.9375,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "DEMO000RP0000V01",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.4102783203125,
+                "t": 378.125,
+                "r": 796.7862955729166,
+                "b": 401.1875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Geographical Area",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 857.8084309895834,
+                "t": 377.5625,
+                "r": 905.835205078125,
+                "b": 401.1875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "India",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 3,
+          "num_cols": 4,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 78.08064524332683,
+                  "t": 280.8125,
+                  "r": 166.22379557291669,
+                  "b": 306.125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Policy No",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.6088663736979,
+                  "t": 281.375,
+                  "r": 501.8457845052083,
+                  "b": 303.3125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "DEMO/2025/000123",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 627.8452555338541,
+                  "t": 280.8125,
+                  "r": 779.2706705729166,
+                  "b": 305.0,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Policy Issued On",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.3734537760416,
+                  "t": 281.9375,
+                  "r": 969.117431640625,
+                  "b": 303.3125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "01/04/2025",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 79.21068572998047,
+                  "t": 329.75,
+                  "r": 189.38961791992188,
+                  "b": 351.6875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Period From",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.6088663736979,
+                  "t": 330.3125,
+                  "r": 418.7878011067708,
+                  "b": 351.125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "01/04/2025",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.9753011067709,
+                  "t": 330.3125,
+                  "r": 719.3785400390625,
+                  "b": 351.125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Period To",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.3734537760416,
+                  "t": 329.75,
+                  "r": 969.117431640625,
+                  "b": 351.125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "31/03/2026",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 77.515625,
+                  "t": 377.5625,
+                  "r": 114.80695597330728,
+                  "b": 399.5,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "UIN",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.6088663736979,
+                  "t": 377.5625,
+                  "r": 511.4511311848958,
+                  "b": 398.9375,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "DEMO000RP0000V01",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.4102783203125,
+                  "t": 378.125,
+                  "r": 796.7862955729166,
+                  "b": 401.1875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Geographical Area",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 857.8084309895834,
+                  "t": 377.5625,
+                  "r": 905.835205078125,
+                  "b": 401.1875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "India",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 69.23249053955078,
+              "t": 1281.9461059570312,
+              "r": 1171.0347900390625,
+              "b": 1184.951904296875,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 78.64566548665364,
+                "t": 484.9765625,
+                "r": 205.77519734700522,
+                "b": 508.5729166666667,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Insured Name",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.17388916015625,
+                "t": 486.1276041666667,
+                "r": 447.038818359375,
+                "b": 507.9973958333333,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "ASHA SAMPLE",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 629.5403238932291,
+                "t": 486.703125,
+                "r": 738.0242106119791,
+                "b": 507.9973958333333,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Contact No.",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.9384765625,
+                "t": 484.9765625,
+                "r": 984.93798828125,
+                "b": 507.421875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "00000 00000",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 78.64566548665364,
+                "t": 533.3203125,
+                "r": 131.757563273112,
+                "b": 556.9166666666666,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Email",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.0438435872396,
+                "t": 532.7447916666666,
+                "r": 491.6754150390625,
+                "b": 556.9166666666666,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "asha@example.com",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 627.8452555338541,
+                "t": 533.3203125,
+                "r": 808.086669921875,
+                "b": 556.3411458333334,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Hypothecated With",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 857.2434895833334,
+                "t": 533.3203125,
+                "r": 886.0594889322916,
+                "b": 556.9166666666666,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "lıN",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 2,
+          "num_cols": 4,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 78.64566548665364,
+                  "t": 484.9765625,
+                  "r": 205.77519734700522,
+                  "b": 508.5729166666667,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Insured Name",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 309.17388916015625,
+                  "t": 486.1276041666667,
+                  "r": 447.038818359375,
+                  "b": 507.9973958333333,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "ASHA SAMPLE",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 629.5403238932291,
+                  "t": 486.703125,
+                  "r": 738.0242106119791,
+                  "b": 507.9973958333333,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Contact No.",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.9384765625,
+                  "t": 484.9765625,
+                  "r": 984.93798828125,
+                  "b": 507.421875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "00000 00000",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 78.64566548665364,
+                  "t": 533.3203125,
+                  "r": 131.757563273112,
+                  "b": 556.9166666666666,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Email",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.0438435872396,
+                  "t": 532.7447916666666,
+                  "r": 491.6754150390625,
+                  "b": 556.9166666666666,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "asha@example.com",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 627.8452555338541,
+                  "t": 533.3203125,
+                  "r": 808.086669921875,
+                  "b": 556.3411458333334,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Hypothecated With",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 857.2434895833334,
+                  "t": 533.3203125,
+                  "r": 886.0594889322916,
+                  "b": 556.9166666666666,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "lıN",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 69.00702667236328,
+              "t": 1165.1793212890625,
+              "r": 1171.1309814453125,
+              "b": 1115.4713134765625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 78.08064524332683,
+                "t": 602.9583333333334,
+                "r": 227.2459716796875,
+                "b": 626.5546875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Insured Address",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.17388916015625,
+                "t": 602.3828125,
+                "r": 787.1809895833334,
+                "b": 627.1302083333334,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "12 Example Street, Demo Nagar, Sample City 000000",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 1,
+          "num_cols": 2,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 78.08064524332683,
+                  "t": 602.9583333333334,
+                  "r": 227.2459716796875,
+                  "b": 626.5546875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Insured Address",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 309.17388916015625,
+                  "t": 602.3828125,
+                  "r": 787.1809895833334,
+                  "b": 627.1302083333334,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "12 Example Street, Demo Nagar, Sample City 000000",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 68.91497802734375,
+              "t": 1056.2095947265625,
+              "r": 1170.509033203125,
+              "b": 863.725830078125,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 78.64566548665364,
+                "t": 712.2053578694662,
+                "r": 218.77067057291666,
+                "b": 734.71875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Registration No",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 307.47884114583337,
+                "t": 711.1071421305338,
+                "r": 446.4737955729167,
+                "b": 733.6205393473307,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "XX 00 XX 0000",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 626.7152099609375,
+                "t": 710.0089314778646,
+                "r": 682.0871988932291,
+                "b": 735.2678578694662,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Make",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.9384765625,
+                "t": 711.65625,
+                "r": 1006.9737955729166,
+                "b": 733.6205393473307,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "DEMO MOTORS",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 78.08064524332683,
+                "t": 759.4285685221354,
+                "r": 140.79788208007812,
+                "b": 782.4910786946615,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Model",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.17388916015625,
+                "t": 759.9776814778646,
+                "r": 434.0433349609375,
+                "b": 781.3928629557291,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "EXAMPLE 1.2",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.4102783203125,
+                "t": 759.4285685221354,
+                "r": 713.7283121744791,
+                "b": 783.5892842610677,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Mfg Year",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 857.2434895833334,
+                "t": 758.8794657389323,
+                "r": 910.9203287760416,
+                "b": 782.4910786946615,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "2024",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 79.21068572998047,
+                "t": 808.2991129557291,
+                "r": 224.98589070638022,
+                "b": 829.7142944335938,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Chassis Number",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.17388916015625,
+                "t": 807.2008972167969,
+                "r": 523.3165283203125,
+                "b": 829.7142944335938,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "DEMOCHASSIS000001",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.9753011067709,
+                "t": 807.75,
+                "r": 770.7953287760416,
+                "b": 831.3616129557291,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Engine Number",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.3734537760416,
+                "t": 807.2008972167969,
+                "r": 1017.7091471354166,
+                "b": 829.7142944335938,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "DEMOENG00001",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 79.21068572998047,
+                "t": 854.4241129557291,
+                "r": 202.95010375976562,
+                "b": 880.2321573893229,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Type of Body",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.0438435872396,
+                "t": 856.0714314778646,
+                "r": 410.8775227864583,
+                "b": 877.4866129557291,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "Hatchback",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 627.8452555338541,
+                "t": 854.9732259114584,
+                "r": 784.3558756510416,
+                "b": 880.2321573893229,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Seating Capacity",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 857.2434895833334,
+                "t": 856.0714314778646,
+                "r": 874.7591145833334,
+                "b": 879.1339314778646,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 3,
+              "end_row_offset_idx": 4,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "5",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 4,
+          "num_cols": 4,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 78.64566548665364,
+                  "t": 712.2053578694662,
+                  "r": 218.77067057291666,
+                  "b": 734.71875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Registration No",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 307.47884114583337,
+                  "t": 711.1071421305338,
+                  "r": 446.4737955729167,
+                  "b": 733.6205393473307,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "XX 00 XX 0000",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 626.7152099609375,
+                  "t": 710.0089314778646,
+                  "r": 682.0871988932291,
+                  "b": 735.2678578694662,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Make",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.9384765625,
+                  "t": 711.65625,
+                  "r": 1006.9737955729166,
+                  "b": 733.6205393473307,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "DEMO MOTORS",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 78.08064524332683,
+                  "t": 759.4285685221354,
+                  "r": 140.79788208007812,
+                  "b": 782.4910786946615,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Model",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 309.17388916015625,
+                  "t": 759.9776814778646,
+                  "r": 434.0433349609375,
+                  "b": 781.3928629557291,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "EXAMPLE 1.2",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.4102783203125,
+                  "t": 759.4285685221354,
+                  "r": 713.7283121744791,
+                  "b": 783.5892842610677,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Mfg Year",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 857.2434895833334,
+                  "t": 758.8794657389323,
+                  "r": 910.9203287760416,
+                  "b": 782.4910786946615,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "2024",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 79.21068572998047,
+                  "t": 808.2991129557291,
+                  "r": 224.98589070638022,
+                  "b": 829.7142944335938,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Chassis Number",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 309.17388916015625,
+                  "t": 807.2008972167969,
+                  "r": 523.3165283203125,
+                  "b": 829.7142944335938,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "DEMOCHASSIS000001",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.9753011067709,
+                  "t": 807.75,
+                  "r": 770.7953287760416,
+                  "b": 831.3616129557291,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Engine Number",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.3734537760416,
+                  "t": 807.2008972167969,
+                  "r": 1017.7091471354166,
+                  "b": 829.7142944335938,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "DEMOENG00001",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 79.21068572998047,
+                  "t": 854.4241129557291,
+                  "r": 202.95010375976562,
+                  "b": 880.2321573893229,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 3,
+                "end_row_offset_idx": 4,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Type of Body",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.0438435872396,
+                  "t": 856.0714314778646,
+                  "r": 410.8775227864583,
+                  "b": 877.4866129557291,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 3,
+                "end_row_offset_idx": 4,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "Hatchback",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 627.8452555338541,
+                  "t": 854.9732259114584,
+                  "r": 784.3558756510416,
+                  "b": 880.2321573893229,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 3,
+                "end_row_offset_idx": 4,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Seating Capacity",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 857.2434895833334,
+                  "t": 856.0714314778646,
+                  "r": 874.7591145833334,
+                  "b": 879.1339314778646,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 3,
+                "end_row_offset_idx": 4,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "5",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/4",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 68.82576751708984,
+              "t": 804.3723754882812,
+              "r": 1170.7216796875,
+              "b": 659.5433349609375,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 78.08064524332683,
+                "t": 962.8125,
+                "r": 287.703125,
+                "b": 988.125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Own Damage Premium",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 309.17388916015625,
+                "t": 964.5,
+                "r": 391.6668294270833,
+                "b": 985.3125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "4,200.00",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.4102783203125,
+                "t": 963.375,
+                "r": 810.9117838541666,
+                "b": 987.0,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Third Party Premium",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.3734537760416,
+                "t": 964.5,
+                "r": 941.9965006510416,
+                "b": 985.3125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "3,400.00",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 78.64566548665364,
+                "t": 1011.75,
+                "r": 195.0398152669271,
+                "b": 1033.6875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Net Premium",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.6088663736979,
+                "t": 1012.3125,
+                "r": 391.6668294270833,
+                "b": 1033.125,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "7,600.00",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.4102783203125,
+                "t": 1011.1875,
+                "r": 734.6340738932291,
+                "b": 1034.25,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "GST @ 18%",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 860.633544921875,
+                "t": 1012.3125,
+                "r": 941.9965006510416,
+                "b": 1033.6875,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 1,
+              "end_row_offset_idx": 2,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "1,368.00",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 78.64566548665364,
+                "t": 1059.5625,
+                "r": 211.42540486653647,
+                "b": 1082.0625,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Total Premium",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.6088663736979,
+                "t": 1060.125,
+                "r": 392.2318522135417,
+                "b": 1080.9375,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "8,968.00",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 628.4102783203125,
+                "t": 1059.5625,
+                "r": 732.3739827473959,
+                "b": 1081.5,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Vehicle IDV",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 858.9384765625,
+                "t": 1060.6875,
+                "r": 940.3014322916666,
+                "b": 1082.0625,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 2,
+              "end_row_offset_idx": 3,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "5,40,000",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 3,
+          "num_cols": 4,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 78.08064524332683,
+                  "t": 962.8125,
+                  "r": 287.703125,
+                  "b": 988.125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Own Damage Premium",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 309.17388916015625,
+                  "t": 964.5,
+                  "r": 391.6668294270833,
+                  "b": 985.3125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "4,200.00",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.4102783203125,
+                  "t": 963.375,
+                  "r": 810.9117838541666,
+                  "b": 987.0,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Third Party Premium",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.3734537760416,
+                  "t": 964.5,
+                  "r": 941.9965006510416,
+                  "b": 985.3125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "3,400.00",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 78.64566548665364,
+                  "t": 1011.75,
+                  "r": 195.0398152669271,
+                  "b": 1033.6875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Net Premium",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.6088663736979,
+                  "t": 1012.3125,
+                  "r": 391.6668294270833,
+                  "b": 1033.125,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "7,600.00",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.4102783203125,
+                  "t": 1011.1875,
+                  "r": 734.6340738932291,
+                  "b": 1034.25,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "GST @ 18%",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 860.633544921875,
+                  "t": 1012.3125,
+                  "r": 941.9965006510416,
+                  "b": 1033.6875,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 1,
+                "end_row_offset_idx": 2,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "1,368.00",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ],
+            [
+              {
+                "bbox": {
+                  "l": 78.64566548665364,
+                  "t": 1059.5625,
+                  "r": 211.42540486653647,
+                  "b": 1082.0625,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Total Premium",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.6088663736979,
+                  "t": 1060.125,
+                  "r": 392.2318522135417,
+                  "b": 1080.9375,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "8,968.00",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 628.4102783203125,
+                  "t": 1059.5625,
+                  "r": 732.3739827473959,
+                  "b": 1081.5,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Vehicle IDV",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 858.9384765625,
+                  "t": 1060.6875,
+                  "r": 940.3014322916666,
+                  "b": 1082.0625,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 2,
+                "end_row_offset_idx": 3,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "5,40,000",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      },
+      {
+        "self_ref": "#/tables/5",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "table",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 68.08914184570312,
+              "t": 600.391845703125,
+              "r": 1171.3638916015625,
+              "b": 551.5006103515625,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              0
+            ]
+          }
+        ],
+        "captions": [],
+        "references": [],
+        "footnotes": [],
+        "data": {
+          "table_cells": [
+            {
+              "bbox": {
+                "l": 77.09677378336589,
+                "t": 1166.234375,
+                "r": 220.73991902669272,
+                "b": 1192.0104166666667,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 0,
+              "end_col_offset_idx": 1,
+              "text": "Nominee Name",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 308.39615885416663,
+                "t": 1167.2864583333333,
+                "r": 436.2046305338542,
+                "b": 1190.4322916666667,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 1,
+              "end_col_offset_idx": 2,
+              "text": "RAVI SAMPLE",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 627.351806640625,
+                "t": 1166.234375,
+                "r": 740.4566243489584,
+                "b": 1192.5364583333333,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 2,
+              "end_col_offset_idx": 3,
+              "text": "Relationship",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            },
+            {
+              "bbox": {
+                "l": 856.95458984375,
+                "t": 1165.7083333333333,
+                "r": 932.1693522135416,
+                "b": 1195.1666666666667,
+                "coord_origin": "TOPLEFT"
+              },
+              "row_span": 1,
+              "col_span": 1,
+              "start_row_offset_idx": 0,
+              "end_row_offset_idx": 1,
+              "start_col_offset_idx": 3,
+              "end_col_offset_idx": 4,
+              "text": "Spouse",
+              "column_header": false,
+              "row_header": false,
+              "row_section": false,
+              "fillable": false
+            }
+          ],
+          "num_rows": 1,
+          "num_cols": 4,
+          "orientation": "rot_0",
+          "grid": [
+            [
+              {
+                "bbox": {
+                  "l": 77.09677378336589,
+                  "t": 1166.234375,
+                  "r": 220.73991902669272,
+                  "b": 1192.0104166666667,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 0,
+                "end_col_offset_idx": 1,
+                "text": "Nominee Name",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 308.39615885416663,
+                  "t": 1167.2864583333333,
+                  "r": 436.2046305338542,
+                  "b": 1190.4322916666667,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 1,
+                "end_col_offset_idx": 2,
+                "text": "RAVI SAMPLE",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 627.351806640625,
+                  "t": 1166.234375,
+                  "r": 740.4566243489584,
+                  "b": 1192.5364583333333,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 2,
+                "end_col_offset_idx": 3,
+                "text": "Relationship",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              },
+              {
+                "bbox": {
+                  "l": 856.95458984375,
+                  "t": 1165.7083333333333,
+                  "r": 932.1693522135416,
+                  "b": 1195.1666666666667,
+                  "coord_origin": "TOPLEFT"
+                },
+                "row_span": 1,
+                "col_span": 1,
+                "start_row_offset_idx": 0,
+                "end_row_offset_idx": 1,
+                "start_col_offset_idx": 3,
+                "end_col_offset_idx": 4,
+                "text": "Spouse",
+                "column_header": false,
+                "row_header": false,
+                "row_section": false,
+                "fillable": false
+              }
+            ]
+          ]
+        },
+        "annotations": []
+      }
+    ],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {
+      "1": {
+        "size": {
+          "width": 1240.0,
+          "height": 1754.0
+        },
+        "page_no": 1
+      }
+    }
+  },
+  "native_pdf_text": [],
+  "rapidocr_layers": {
+    "version": "3.10.0",
+    "backend": "torch",
+    "dpi": 200,
+    "pages": [
+      {
+        "page": 1,
+        "width_px": 2584,
+        "height_px": 3655,
+        "full_page_lines": [
+          {
+            "text": "Example General Insurance Company Limited",
+            "confidence": 0.9871,
+            "bbox_pixel": [
+              141.31,
+              110.53,
+              1611.33,
+              189.75
+            ]
+          },
+          {
+            "text": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+            "confidence": 0.9981,
+            "bbox_pixel": [
+              141.31,
+              224.75,
+              1530.58,
+              278.18
+            ]
+          },
+          {
+            "text": "Private Car Package Policy",
+            "confidence": 0.9991,
+            "bbox_pixel": [
+              137.64,
+              303.97,
+              734.09,
+              366.61
+            ]
+          },
+          {
+            "text": "SPECIMEN - fictional data for software demonstration",
+            "confidence": 0.9896,
+            "bbox_pixel": [
+              141.31,
+              375.82,
+              1145.18,
+              427.4
+            ]
+          },
+          {
+            "text": "Policy Details",
+            "confidence": 0.9981,
+            "bbox_pixel": [
+              139.48,
+              484.51,
+              451.47,
+              545.3
+            ]
+          },
+          {
+            "text": "Policy No",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              155.99,
+              580.3,
+              352.36,
+              644.78
+            ]
+          },
+          {
+            "text": "DEMO/2025/000123",
+            "confidence": 0.9997,
+            "bbox_pixel": [
+              642.33,
+              585.83,
+              1046.08,
+              633.73
+            ]
+          },
+          {
+            "text": "Policy Issued On",
+            "confidence": 0.9989,
+            "bbox_pixel": [
+              1306.68,
+              583.99,
+              1624.18,
+              639.26
+            ]
+          },
+          {
+            "text": "01/04/2025",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1782.01,
+              580.3,
+              2024.26,
+              635.57
+            ]
+          },
+          {
+            "text": "Period From",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              159.66,
+              687.15,
+              398.24,
+              736.9
+            ]
+          },
+          {
+            "text": "01/04/2025",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              638.66,
+              685.31,
+              875.4,
+              735.05
+            ]
+          },
+          {
+            "text": "Period To",
+            "confidence": 0.9986,
+            "bbox_pixel": [
+              1304.85,
+              685.31,
+              1499.38,
+              736.9
+            ]
+          },
+          {
+            "text": "31/03/2026",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1785.68,
+              685.31,
+              2022.42,
+              735.05
+            ]
+          },
+          {
+            "text": "UIN",
+            "confidence": 0.9997,
+            "bbox_pixel": [
+              157.83,
+              782.95,
+              244.09,
+              841.9
+            ]
+          },
+          {
+            "text": "DEMO000RP0000V01",
+            "confidence": 0.9947,
+            "bbox_pixel": [
+              640.49,
+              786.64,
+              1068.1,
+              834.53
+            ]
+          },
+          {
+            "text": "Geographical Area",
+            "confidence": 0.9974,
+            "bbox_pixel": [
+              1308.52,
+              784.79,
+              1664.55,
+              840.06
+            ]
+          },
+          {
+            "text": "India",
+            "confidence": 0.9971,
+            "bbox_pixel": [
+              1780.17,
+              781.11,
+              1892.12,
+              843.74
+            ]
+          },
+          {
+            "text": "Insured Details",
+            "confidence": 0.9996,
+            "bbox_pixel": [
+              143.15,
+              913.75,
+              486.34,
+              963.49
+            ]
+          },
+          {
+            "text": "Insured Name",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              159.66,
+              1011.39,
+              431.28,
+              1061.13
+            ]
+          },
+          {
+            "text": "ASHA SAMPLE",
+            "confidence": 0.9994,
+            "bbox_pixel": [
+              642.33,
+              1013.23,
+              932.3,
+              1057.44
+            ]
+          },
+          {
+            "text": "Contact No.",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1303.01,
+              1005.86,
+              1543.43,
+              1061.13
+            ]
+          },
+          {
+            "text": "00000 00000",
+            "confidence": 0.9925,
+            "bbox_pixel": [
+              1785.68,
+              1009.55,
+              2055.45,
+              1059.29
+            ]
+          },
+          {
+            "text": "Email",
+            "confidence": 0.9998,
+            "bbox_pixel": [
+              155.99,
+              1105.34,
+              278.95,
+              1166.14
+            ]
+          },
+          {
+            "text": "asha@example.com",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              640.49,
+              1109.03,
+              1027.73,
+              1164.29
+            ]
+          },
+          {
+            "text": "Hypothecated With",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              1304.85,
+              1107.19,
+              1686.57,
+              1166.14
+            ]
+          },
+          {
+            "text": "Nil",
+            "confidence": 0.9993,
+            "bbox_pixel": [
+              1778.34,
+              1105.34,
+              1851.74,
+              1167.98
+            ]
+          },
+          {
+            "text": "Insured Address",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              161.5,
+              1258.25,
+              475.32,
+              1307.99
+            ]
+          },
+          {
+            "text": "12 Example Street, Demo Nagar, Sample City 000000",
+            "confidence": 0.9845,
+            "bbox_pixel": [
+              644.16,
+              1256.41,
+              1642.53,
+              1311.67
+            ]
+          },
+          {
+            "text": "Particulars of Insured Vehicle",
+            "confidence": 0.9973,
+            "bbox_pixel": [
+              143.15,
+              1381.68,
+              813.01,
+              1435.1
+            ]
+          },
+          {
+            "text": "Registration No",
+            "confidence": 0.9995,
+            "bbox_pixel": [
+              159.66,
+              1481.16,
+              458.81,
+              1536.43
+            ]
+          },
+          {
+            "text": "XX 00 XX 0000",
+            "confidence": 0.9441,
+            "bbox_pixel": [
+              640.49,
+              1484.84,
+              930.46,
+              1529.06
+            ]
+          },
+          {
+            "text": "Make",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              1301.18,
+              1477.47,
+              1425.97,
+              1538.27
+            ]
+          },
+          {
+            "text": "DEMO MOTORS",
+            "confidence": 0.9996,
+            "bbox_pixel": [
+              1787.51,
+              1483.0,
+              2099.5,
+              1530.9
+            ]
+          },
+          {
+            "text": "Model",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              155.99,
+              1576.96,
+              297.31,
+              1635.91
+            ]
+          },
+          {
+            "text": "EXAMPLE 1.2",
+            "confidence": 0.9953,
+            "bbox_pixel": [
+              642.33,
+              1584.32,
+              906.6,
+              1628.54
+            ]
+          },
+          {
+            "text": "Mfg Year",
+            "confidence": 0.9995,
+            "bbox_pixel": [
+              1299.34,
+              1575.11,
+              1495.71,
+              1645.12
+            ]
+          },
+          {
+            "text": "2024",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1778.34,
+              1576.96,
+              1903.13,
+              1637.75
+            ]
+          },
+          {
+            "text": "Chassis Number",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              163.34,
+              1681.96,
+              469.82,
+              1731.7
+            ]
+          },
+          {
+            "text": "DEMOCHASSIS000001",
+            "confidence": 0.9987,
+            "bbox_pixel": [
+              642.33,
+              1681.96,
+              1093.8,
+              1729.86
+            ]
+          },
+          {
+            "text": "Engine Number",
+            "confidence": 0.9956,
+            "bbox_pixel": [
+              1304.85,
+              1678.28,
+              1609.49,
+              1737.23
+            ]
+          },
+          {
+            "text": "DEMOENG00001",
+            "confidence": 0.9998,
+            "bbox_pixel": [
+              1787.51,
+              1681.96,
+              2125.19,
+              1729.86
+            ]
+          },
+          {
+            "text": "Type of Body",
+            "confidence": 0.9989,
+            "bbox_pixel": [
+              157.83,
+              1772.23,
+              427.61,
+              1844.08
+            ]
+          },
+          {
+            "text": "Hatchback",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              634.99,
+              1779.6,
+              860.72,
+              1834.87
+            ]
+          },
+          {
+            "text": "Seating Capacity",
+            "confidence": 0.9792,
+            "bbox_pixel": [
+              1306.68,
+              1781.44,
+              1637.02,
+              1836.71
+            ]
+          },
+          {
+            "text": "5",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1782.01,
+              1779.6,
+              1826.05,
+              1834.87
+            ]
+          },
+          {
+            "text": "Schedule of Premium",
+            "confidence": 0.9997,
+            "bbox_pixel": [
+              144.98,
+              1908.56,
+              638.66,
+              1958.3
+            ]
+          },
+          {
+            "text": "Own Damage Premium",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              163.34,
+              2008.04,
+              598.28,
+              2057.78
+            ]
+          },
+          {
+            "text": "4,200.00",
+            "confidence": 0.9997,
+            "bbox_pixel": [
+              638.66,
+              2004.35,
+              822.18,
+              2061.46
+            ]
+          },
+          {
+            "text": "Third Party Premium",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1310.35,
+              2006.2,
+              1692.08,
+              2061.46
+            ]
+          },
+          {
+            "text": "3,400.00",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1780.17,
+              2000.67,
+              1971.03,
+              2063.31
+            ]
+          },
+          {
+            "text": "Net Premium",
+            "confidence": 0.9996,
+            "bbox_pixel": [
+              159.66,
+              2107.52,
+              409.26,
+              2157.26
+            ]
+          },
+          {
+            "text": "7,600.00",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              636.82,
+              2103.84,
+              822.18,
+              2160.95
+            ]
+          },
+          {
+            "text": "GST @ 18%",
+            "confidence": 0.9759,
+            "bbox_pixel": [
+              1304.85,
+              2103.84,
+              1534.25,
+              2159.1
+            ]
+          },
+          {
+            "text": "1,368.00",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1787.51,
+              2103.84,
+              1969.2,
+              2160.95
+            ]
+          },
+          {
+            "text": "Total Premium",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              159.66,
+              2205.16,
+              445.96,
+              2260.43
+            ]
+          },
+          {
+            "text": "8,968.00",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              634.99,
+              2201.47,
+              824.02,
+              2264.11
+            ]
+          },
+          {
+            "text": "Vehicle IDV",
+            "confidence": 0.9998,
+            "bbox_pixel": [
+              1304.85,
+              2203.32,
+              1532.41,
+              2258.58
+            ]
+          },
+          {
+            "text": "5,40,000",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1780.17,
+              2201.47,
+              1967.36,
+              2264.11
+            ]
+          },
+          {
+            "text": "Nominee Details",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              143.15,
+              2334.12,
+              519.37,
+              2383.86
+            ]
+          },
+          {
+            "text": "Nominee Name",
+            "confidence": 0.9997,
+            "bbox_pixel": [
+              157.83,
+              2431.75,
+              458.81,
+              2487.02
+            ]
+          },
+          {
+            "text": "RAVI SAMPLE",
+            "confidence": 0.9993,
+            "bbox_pixel": [
+              638.66,
+              2429.91,
+              913.94,
+              2485.18
+            ]
+          },
+          {
+            "text": "Relationship",
+            "confidence": 1.0,
+            "bbox_pixel": [
+              1301.18,
+              2424.39,
+              1545.26,
+              2490.71
+            ]
+          },
+          {
+            "text": "Spouse",
+            "confidence": 0.9999,
+            "bbox_pixel": [
+              1780.17,
+              2426.23,
+              1945.34,
+              2492.55
+            ]
+          },
+          {
+            "text": "Limitations as to Use",
+            "confidence": 0.9979,
+            "bbox_pixel": [
+              143.15,
+              2558.87,
+              612.97,
+              2608.61
+            ]
+          },
+          {
+            "text": "The policy covers use of the vehicle for any purpose other than hire or reward,",
+            "confidence": 0.9986,
+            "bbox_pixel": [
+              143.15,
+              2630.72,
+              1572.79,
+              2685.98
+            ]
+          },
+          {
+            "text": "carriage of goods, organised racing, pace making and speed testing.",
+            "confidence": 0.9993,
+            "bbox_pixel": [
+              141.31,
+              2695.19,
+              1420.47,
+              2748.62
+            ]
+          }
+        ],
+        "new_full_page_lines": [
+          {
+            "text": "Private Car Package Policy",
+            "confidence": 0.9991,
+            "bbox_pixel": [
+              137.64,
+              303.97,
+              734.09,
+              366.61
+            ]
+          },
+          {
+            "text": "SPECIMEN - fictional data for software demonstration",
+            "confidence": 0.9896,
+            "bbox_pixel": [
+              141.31,
+              375.82,
+              1145.18,
+              427.4
+            ]
+          },
+          {
+            "text": "Nil",
+            "confidence": 0.9993,
+            "bbox_pixel": [
+              1778.34,
+              1105.34,
+              1851.74,
+              1167.98
+            ]
+          },
+          {
+            "text": "The policy covers use of the vehicle for any purpose other than hire or reward,",
+            "confidence": 0.9986,
+            "bbox_pixel": [
+              143.15,
+              2630.72,
+              1572.79,
+              2685.98
+            ]
+          },
+          {
+            "text": "carriage of goods, organised racing, pace making and speed testing.",
+            "confidence": 0.9993,
+            "bbox_pixel": [
+              141.31,
+              2695.19,
+              1420.47,
+              2748.62
+            ]
+          }
+        ],
+        "full_page_ocr_enabled": true,
+        "regions": [
+          {
+            "kind": "footer",
+            "bbox_pixel": [
+              0,
+              3435,
+              2584,
+              3655
+            ],
+            "upscaled_2x_lines": []
+          }
+        ]
+      }
+    ],
+    "note": "Supplemental OCR evidence; review disagreements before replacing Docling text.",
+    "profiling": {
+      "model_initialization_seconds": 0.007,
+      "page_rendering_seconds": 0.087,
+      "crop_preparation_seconds": 0,
+      "roi_ocr_inference_seconds": 0,
+      "full_page_ocr_inference_seconds": 4.142,
+      "supplemental_region_seconds": 0.973
+    }
+  },
+  "classification": {
+    "status": "classified",
+    "decision": "insurance_policy",
+    "model": "cross-encoder/nli-distilroberta-base",
+    "model_score": 0.7616,
+    "top_label": "insurance policy",
+    "scores": {
+      "tax invoice": 0.0539,
+      "insurance policy": 0.7616,
+      "other document": 0.1845
+    },
+    "hypothesis_template": "This document is a {}.",
+    "text_sources": [
+      "rapidocr",
+      "docling"
+    ],
+    "words_used": 100,
+    "review_thresholds": {
+      "minimum_top_score": 0.7,
+      "minimum_margin": 0.2
+    },
+    "note": "Relative zero-shot model scores across three document types, not calibrated probabilities. Review critical decisions."
+  }
+}

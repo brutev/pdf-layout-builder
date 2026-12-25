@@ -1,0 +1,489 @@
+{
+  "reviewed_pages": 3,
+  "reviewed_ocr_lines": 45,
+  "association_precision": 1.0,
+  "association_recall": 1.0,
+  "reviewed_cell_accuracy": 1.0,
+  "holdout_reviewed_lines": 15,
+  "holdout_precision": 1.0,
+  "holdout_recall": 1.0,
+  "column_crossing_errors_in_reviewed_cells": 0,
+  "all_lines": [
+    {
+      "document": "invoice",
+      "ocr_lines": 64,
+      "associated_lines": 64,
+      "unassigned_lines": 0,
+      "duplicate_reconstructed_line_ids": 0,
+      "association_seconds": 0.0153
+    },
+    {
+      "document": "policy",
+      "ocr_lines": 149,
+      "associated_lines": 148,
+      "unassigned_lines": 1,
+      "duplicate_reconstructed_line_ids": 0,
+      "association_seconds": 0.0466
+    },
+    {
+      "document": "small_policy",
+      "ocr_lines": 119,
+      "associated_lines": 119,
+      "unassigned_lines": 0,
+      "duplicate_reconstructed_line_ids": 0,
+      "association_seconds": 0.025
+    }
+  ],
+  "reviewed_examples": [
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0001",
+      "expected_region_id": "1-54",
+      "actual_region_id": "1-54",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0002",
+      "expected_region_id": "1-52",
+      "actual_region_id": "1-52",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0006",
+      "expected_region_id": "1-50",
+      "actual_region_id": "1-50",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0017",
+      "expected_region_id": "1-40",
+      "actual_region_id": "1-40",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0018",
+      "expected_region_id": "1-39",
+      "actual_region_id": "1-39",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0037",
+      "expected_region_id": "1-30",
+      "actual_region_id": "1-30",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0039",
+      "expected_region_id": "1-28",
+      "actual_region_id": "1-28",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0046",
+      "expected_region_id": "1-21",
+      "actual_region_id": "1-21",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0059",
+      "expected_region_id": "1-9",
+      "actual_region_id": "1-9",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0063",
+      "expected_region_id": "1-5",
+      "actual_region_id": "1-5",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0003",
+      "expected_region_id": "1-53",
+      "actual_region_id": "1-53",
+      "expected_type": "cell",
+      "review_set": "holdout",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0007",
+      "expected_region_id": "1-49",
+      "actual_region_id": "1-49",
+      "expected_type": "cell",
+      "review_set": "holdout",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0029",
+      "expected_region_id": "1-35",
+      "actual_region_id": "1-35",
+      "expected_type": "cell",
+      "review_set": "holdout",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0050",
+      "expected_region_id": "1-17",
+      "actual_region_id": "1-17",
+      "expected_type": "cell",
+      "review_set": "holdout",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "invoice",
+      "ocr_line_id": "p001_ocr_0060",
+      "expected_region_id": "1-8",
+      "actual_region_id": "1-8",
+      "expected_type": "cell",
+      "review_set": "holdout",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0004",
+      "expected_region_id": "1-409",
+      "actual_region_id": "1-409",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0015",
+      "expected_region_id": "1-379",
+      "actual_region_id": "1-379",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0020",
+      "expected_region_id": "1-86",
+      "actual_region_id": "1-86",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0025",
+      "expected_region_id": "1-80",
+      "actual_region_id": "1-80",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0032",
+      "expected_region_id": null,
+      "actual_region_id": null,
+      "expected_type": "unassigned",
+      "review_set": "development",
+      "actual_type": null,
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0033",
+      "expected_region_id": "1-355",
+      "actual_region_id": "1-355",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0048",
+      "expected_region_id": "1-60",
+      "actual_region_id": "1-60",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0052",
+      "expected_region_id": "1-56",
+      "actual_region_id": "1-56",
+      "expected_type": "cell",
+      "review_set": "development",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0066",
+      "expected_region_id": "1-305",
+      "actual_region_id": "1-305",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0087",
+      "expected_region_id": "1-269",
+      "actual_region_id": "1-269",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0006",
+      "expected_region_id": "1-404",
+      "actual_region_id": "1-404",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0026",
+      "expected_region_id": "1-361",
+      "actual_region_id": "1-361",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0031",
+      "expected_region_id": "1-352",
+      "actual_region_id": "1-352",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0064",
+      "expected_region_id": "1-47",
+      "actual_region_id": "1-47",
+      "expected_type": "cell",
+      "review_set": "holdout",
+      "actual_type": "cell",
+      "correct": true
+    },
+    {
+      "document": "policy",
+      "ocr_line_id": "p001_ocr_0074",
+      "expected_region_id": "1-288",
+      "actual_region_id": "1-288",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0001",
+      "expected_region_id": "1-262",
+      "actual_region_id": "1-262",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0002",
+      "expected_region_id": "1-257",
+      "actual_region_id": "1-257",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0005",
+      "expected_region_id": "1-250",
+      "actual_region_id": "1-250",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0014",
+      "expected_region_id": "1-245",
+      "actual_region_id": "1-245",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0026",
+      "expected_region_id": "1-208",
+      "actual_region_id": "1-208",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0050",
+      "expected_region_id": "1-155",
+      "actual_region_id": "1-155",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0065",
+      "expected_region_id": "1-125",
+      "actual_region_id": "1-125",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0085",
+      "expected_region_id": "1-91",
+      "actual_region_id": "1-91",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0101",
+      "expected_region_id": "1-37",
+      "actual_region_id": "1-37",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0119",
+      "expected_region_id": "1-5",
+      "actual_region_id": "1-5",
+      "expected_type": "text",
+      "review_set": "development",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0012",
+      "expected_region_id": "1-247",
+      "actual_region_id": "1-247",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0035",
+      "expected_region_id": "1-197",
+      "actual_region_id": "1-197",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0055",
+      "expected_region_id": "1-145",
+      "actual_region_id": "1-145",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0096",
+      "expected_region_id": "1-51",
+      "actual_region_id": "1-51",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    },
+    {
+      "document": "small_policy",
+      "ocr_line_id": "p001_ocr_0106",
+      "expected_region_id": "1-30",
+      "actual_region_id": "1-30",
+      "expected_type": "text",
+      "review_set": "holdout",
+      "actual_type": "text",
+      "correct": true
+    }
+  ]
+}

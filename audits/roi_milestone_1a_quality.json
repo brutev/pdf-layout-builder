@@ -1,0 +1,456 @@
+{
+  "source": "private policy scan (not included), page 1, rendered at 200 DPI (807 x 1075 pixels)",
+  "normalization": "lowercase ASCII words; punctuation removed",
+  "high_confidence_threshold": 0.8,
+  "full_page": {
+    "snippets": 17,
+    "covered_snippets": 17,
+    "character_error_rate": 0.13812154696132597,
+    "word_error_rate": 0.4576271186440678,
+    "high_confidence_snippets": 9,
+    "high_confidence_character_error_rate": 0.06635071090047394,
+    "high_confidence_word_error_rate": 0.2857142857142857,
+    "high_confidence_exact_matches": 3,
+    "rows": [
+      {
+        "id": "insurer",
+        "ground_truth": "The Oriental Insurance Company Limited",
+        "prediction": "The Oriental Insurance Company Limited",
+        "high_confidence_prediction": "The Oriental Insurance Company Limited",
+        "confidence": [
+          0.9886
+        ],
+        "character_errors": 0,
+        "reference_characters": 38,
+        "word_errors": 0,
+        "reference_words": 5
+      },
+      {
+        "id": "document_title",
+        "ground_truth": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "prediction": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "high_confidence_prediction": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "confidence": [
+          0.9913
+        ],
+        "character_errors": 0,
+        "reference_characters": 47,
+        "word_errors": 0,
+        "reference_words": 6
+      },
+      {
+        "id": "policy_type",
+        "ground_truth": "PRIVATE CAR PACKAGE POLICY - ZONE A",
+        "prediction": "PRIVATE CAR PACKAGE POLICY - ZONE A",
+        "high_confidence_prediction": "PRIVATE CAR PACKAGE POLICY - ZONE A",
+        "confidence": [
+          0.968
+        ],
+        "character_errors": 0,
+        "reference_characters": 33,
+        "word_errors": 0,
+        "reference_words": 6
+      },
+      {
+        "id": "policy_label",
+        "ground_truth": "Policy No",
+        "prediction": "Polcy Mo",
+        "high_confidence_prediction": "Polcy Mo",
+        "confidence": [
+          0.8743
+        ],
+        "character_errors": 2,
+        "reference_characters": 9,
+        "word_errors": 2,
+        "reference_words": 2
+      },
+      {
+        "id": "agent_heading",
+        "ground_truth": "Agent/Broker Details",
+        "prediction": "Apenstroker Detalis",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7827
+        ],
+        "character_errors": 6,
+        "reference_characters": 20,
+        "word_errors": 3,
+        "reference_words": 3
+      },
+      {
+        "id": "period_label",
+        "ground_truth": "Period of Insurance",
+        "prediction": "Period at inaurance",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7855
+        ],
+        "character_errors": 3,
+        "reference_characters": 19,
+        "word_errors": 2,
+        "reference_words": 3
+      },
+      {
+        "id": "vehicle_heading",
+        "ground_truth": "Particulars of Insured Vehicle",
+        "prediction": "Particlers of tauned Vehicie:",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7301
+        ],
+        "character_errors": 7,
+        "reference_characters": 30,
+        "word_errors": 3,
+        "reference_words": 4
+      },
+      {
+        "id": "registration_label",
+        "ground_truth": "Registration Mark & Place",
+        "prediction": "Pagiatratian Mars A Focs",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7995,
+          0.5092
+        ],
+        "character_errors": 10,
+        "reference_characters": 23,
+        "word_errors": 4,
+        "reference_words": 3
+      },
+      {
+        "id": "engine_chassis_label",
+        "ground_truth": "Engine No. & Chassis No.",
+        "prediction": "Englne No. à Chisss No",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7227,
+          0.5835
+        ],
+        "character_errors": 3,
+        "reference_characters": 20,
+        "word_errors": 2,
+        "reference_words": 4
+      },
+      {
+        "id": "make_model_label",
+        "ground_truth": "Make - Model",
+        "prediction": "Make- Miodel",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.5969
+        ],
+        "character_errors": 1,
+        "reference_characters": 10,
+        "word_errors": 1,
+        "reference_words": 2
+      },
+      {
+        "id": "body_label",
+        "ground_truth": "Type Of Body",
+        "prediction": "Type Or ody",
+        "high_confidence_prediction": "Type Or ody",
+        "confidence": [
+          0.8766
+        ],
+        "character_errors": 2,
+        "reference_characters": 12,
+        "word_errors": 2,
+        "reference_words": 3
+      },
+      {
+        "id": "use_heading",
+        "ground_truth": "Limitations as to use:",
+        "prediction": "Linitalions as to use:",
+        "high_confidence_prediction": "Linitalions as to use:",
+        "confidence": [
+          0.8854
+        ],
+        "character_errors": 2,
+        "reference_characters": 21,
+        "word_errors": 1,
+        "reference_words": 4
+      },
+      {
+        "id": "liability_heading",
+        "ground_truth": "Limit of Liability:",
+        "prediction": "Limit of Liabityt",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7212
+        ],
+        "character_errors": 3,
+        "reference_characters": 18,
+        "word_errors": 1,
+        "reference_words": 3
+      },
+      {
+        "id": "idv_heading",
+        "ground_truth": "Insured's Declared Value",
+        "prediction": "inued's Dectared Yalue",
+        "high_confidence_prediction": "inued's Dectared Yalue",
+        "confidence": [
+          0.8143
+        ],
+        "character_errors": 4,
+        "reference_characters": 24,
+        "word_errors": 3,
+        "reference_words": 4
+      },
+      {
+        "id": "vehicle_label",
+        "ground_truth": "For the Vehicle",
+        "prediction": "For the Veticle",
+        "high_confidence_prediction": "For the Veticle",
+        "confidence": [
+          0.9516
+        ],
+        "character_errors": 1,
+        "reference_characters": 15,
+        "word_errors": 1,
+        "reference_words": 3
+      },
+      {
+        "id": "trailers_label",
+        "ground_truth": "For Trailers",
+        "prediction": "For Traliere",
+        "high_confidence_prediction": "For Traliere",
+        "confidence": [
+          0.8241
+        ],
+        "character_errors": 3,
+        "reference_characters": 12,
+        "word_errors": 1,
+        "reference_words": 2
+      },
+      {
+        "id": "total_label",
+        "ground_truth": "Total Value",
+        "prediction": "Total Yate",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7188
+        ],
+        "character_errors": 3,
+        "reference_characters": 11,
+        "word_errors": 1,
+        "reference_words": 2
+      }
+    ]
+  },
+  "roi": {
+    "snippets": 17,
+    "covered_snippets": 8,
+    "character_error_rate": 0.5138121546961326,
+    "word_error_rate": 0.6779661016949152,
+    "high_confidence_snippets": 3,
+    "high_confidence_character_error_rate": 0.0,
+    "high_confidence_word_error_rate": 0.0,
+    "high_confidence_exact_matches": 3,
+    "rows": [
+      {
+        "id": "insurer",
+        "ground_truth": "The Oriental Insurance Company Limited",
+        "prediction": "The Oriental Insurance Company Limited",
+        "high_confidence_prediction": "The Oriental Insurance Company Limited",
+        "confidence": [
+          0.9814,
+          0.9994
+        ],
+        "character_errors": 0,
+        "reference_characters": 38,
+        "word_errors": 0,
+        "reference_words": 5
+      },
+      {
+        "id": "document_title",
+        "ground_truth": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "prediction": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "high_confidence_prediction": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+        "confidence": [
+          0.9977
+        ],
+        "character_errors": 0,
+        "reference_characters": 47,
+        "word_errors": 0,
+        "reference_words": 6
+      },
+      {
+        "id": "policy_type",
+        "ground_truth": "PRIVATE CAR PACKAGE POLICY - ZONE A",
+        "prediction": "PRIVATE CAR PACKAGE POLICY - ZONE A",
+        "high_confidence_prediction": "PRIVATE CAR PACKAGE POLICY - ZONE A",
+        "confidence": [
+          0.9793
+        ],
+        "character_errors": 0,
+        "reference_characters": 33,
+        "word_errors": 0,
+        "reference_words": 6
+      },
+      {
+        "id": "policy_label",
+        "ground_truth": "Policy No",
+        "prediction": "Poley Mo",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7984
+        ],
+        "character_errors": 3,
+        "reference_characters": 9,
+        "word_errors": 2,
+        "reference_words": 2
+      },
+      {
+        "id": "agent_heading",
+        "ground_truth": "Agent/Broker Details",
+        "prediction": "Apeattroker Cetalls",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.6915
+        ],
+        "character_errors": 6,
+        "reference_characters": 20,
+        "word_errors": 3,
+        "reference_words": 3
+      },
+      {
+        "id": "period_label",
+        "ground_truth": "Period of Insurance",
+        "prediction": "Period sliraurancn",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.744
+        ],
+        "character_errors": 6,
+        "reference_characters": 19,
+        "word_errors": 2,
+        "reference_words": 3
+      },
+      {
+        "id": "vehicle_heading",
+        "ground_truth": "Particulars of Insured Vehicle",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 30,
+        "reference_characters": 30,
+        "word_errors": 4,
+        "reference_words": 4
+      },
+      {
+        "id": "registration_label",
+        "ground_truth": "Registration Mark & Place",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 23,
+        "reference_characters": 23,
+        "word_errors": 3,
+        "reference_words": 3
+      },
+      {
+        "id": "engine_chassis_label",
+        "ground_truth": "Engine No. & Chassis No.",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 20,
+        "reference_characters": 20,
+        "word_errors": 4,
+        "reference_words": 4
+      },
+      {
+        "id": "make_model_label",
+        "ground_truth": "Make - Model",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 10,
+        "reference_characters": 10,
+        "word_errors": 2,
+        "reference_words": 2
+      },
+      {
+        "id": "body_label",
+        "ground_truth": "Type Of Body",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 12,
+        "reference_characters": 12,
+        "word_errors": 3,
+        "reference_words": 3
+      },
+      {
+        "id": "use_heading",
+        "ground_truth": "Limitations as to use:",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 21,
+        "reference_characters": 21,
+        "word_errors": 4,
+        "reference_words": 4
+      },
+      {
+        "id": "liability_heading",
+        "ground_truth": "Limit of Liability:",
+        "prediction": "LimtetUapety",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.5672
+        ],
+        "character_errors": 11,
+        "reference_characters": 18,
+        "word_errors": 3,
+        "reference_words": 3
+      },
+      {
+        "id": "idv_heading",
+        "ground_truth": "Insured's Declared Value",
+        "prediction": "inwed's Deciard Yalue",
+        "high_confidence_prediction": "",
+        "confidence": [
+          0.7964
+        ],
+        "character_errors": 6,
+        "reference_characters": 24,
+        "word_errors": 3,
+        "reference_words": 4
+      },
+      {
+        "id": "vehicle_label",
+        "ground_truth": "For the Vehicle",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 15,
+        "reference_characters": 15,
+        "word_errors": 3,
+        "reference_words": 3
+      },
+      {
+        "id": "trailers_label",
+        "ground_truth": "For Trailers",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 12,
+        "reference_characters": 12,
+        "word_errors": 2,
+        "reference_words": 2
+      },
+      {
+        "id": "total_label",
+        "ground_truth": "Total Value",
+        "prediction": "",
+        "high_confidence_prediction": "",
+        "confidence": [],
+        "character_errors": 11,
+        "reference_characters": 11,
+        "word_errors": 2,
+        "reference_words": 2
+      }
+    ]
+  }
+}

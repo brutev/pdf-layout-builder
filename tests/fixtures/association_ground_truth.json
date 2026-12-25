@@ -1,0 +1,308 @@
+{
+  "method": "Manually reviewed source pages with OCR boxes and top layout candidates overlaid. The expected region is the smallest region covering the complete line; a line mixing watermark and form text has no reliable single match.",
+  "pages": [
+    {
+      "name": "invoice",
+      "source": "private source page (not included): invoice",
+      "samples": [
+        {
+          "ocr_line_id": "p001_ocr_0001",
+          "text": "TAX INVOICE",
+          "expected_region_id": "1-54",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0002",
+          "text": "Invoice No.: INV/2025/001",
+          "expected_region_id": "1-52",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0006",
+          "text": "Supplier Details",
+          "expected_region_id": "1-50",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0017",
+          "text": "Description of",
+          "expected_region_id": "1-40",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0018",
+          "text": "HSN/SAC",
+          "expected_region_id": "1-39",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0037",
+          "text": "Laptop",
+          "expected_region_id": "1-30",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0039",
+          "text": "2",
+          "expected_region_id": "1-28",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0046",
+          "text": "Wireless Mouse",
+          "expected_region_id": "1-21",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0059",
+          "text": "1,02,500",
+          "expected_region_id": "1-9",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0063",
+          "text": "Place of Supply / Shipping Address",
+          "expected_region_id": "1-5",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0003",
+          "text": "Date of Issue",
+          "expected_region_id": "1-53",
+          "expected_type": "cell",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0007",
+          "text": "Recipient Details",
+          "expected_region_id": "1-49",
+          "expected_type": "cell",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0029",
+          "text": "CGST 9 percent",
+          "expected_region_id": "1-35",
+          "expected_type": "cell",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0050",
+          "text": "2,500",
+          "expected_region_id": "1-17",
+          "expected_type": "cell",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0060",
+          "text": "9,225",
+          "expected_region_id": "1-8",
+          "expected_type": "cell",
+          "review_set": "holdout"
+        }
+      ]
+    },
+    {
+      "name": "policy",
+      "source": "private source page (not included): policy",
+      "samples": [
+        {
+          "ocr_line_id": "p001_ocr_0004",
+          "text": "Bundled - Two wheeler Policy",
+          "expected_region_id": "1-409",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0015",
+          "text": "Certificate cum Policy No",
+          "expected_region_id": "1-379",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0020",
+          "text": "Chamber / Eldeco address",
+          "expected_region_id": "1-86",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0025",
+          "text": "OD period",
+          "expected_region_id": "1-80",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0032",
+          "text": "Watermark merged with address",
+          "expected_region_id": null,
+          "expected_type": "unassigned"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0033",
+          "text": "[redacted: private source document]",
+          "expected_region_id": "1-355",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0048",
+          "text": "Make",
+          "expected_region_id": "1-60",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0052",
+          "text": "Year",
+          "expected_region_id": "1-56",
+          "expected_type": "cell"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0066",
+          "text": "Chassis number",
+          "expected_region_id": "1-305",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0087",
+          "text": "Basic Third Party Liability",
+          "expected_region_id": "1-269",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0006",
+          "text": "Product Code and UIN",
+          "expected_region_id": "1-404",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0026",
+          "text": "Period of Insurance",
+          "expected_region_id": "1-361",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0031",
+          "text": "Insured Name",
+          "expected_region_id": "1-352",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0064",
+          "text": "2021",
+          "expected_region_id": "1-47",
+          "expected_type": "cell",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0074",
+          "text": "Total Value",
+          "expected_region_id": "1-288",
+          "expected_type": "text",
+          "review_set": "holdout"
+        }
+      ]
+    },
+    {
+      "name": "small_policy",
+      "source": "private source page (not included): small_policy",
+      "samples": [
+        {
+          "ocr_line_id": "p001_ocr_0001",
+          "text": "The Oriental Insurance Company Limited",
+          "expected_region_id": "1-262",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0002",
+          "text": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE",
+          "expected_region_id": "1-257",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0005",
+          "text": "PRIVATE CAR PACKAGE POLICY",
+          "expected_region_id": "1-250",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0014",
+          "text": "Policy number",
+          "expected_region_id": "1-245",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0026",
+          "text": "Address",
+          "expected_region_id": "1-208",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0050",
+          "text": "Period of Insurance",
+          "expected_region_id": "1-155",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0065",
+          "text": "Particulars of Insured Vehicle",
+          "expected_region_id": "1-125",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0085",
+          "text": "Limitations as to use",
+          "expected_region_id": "1-91",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0101",
+          "text": "Insured's Declared Value",
+          "expected_region_id": "1-37",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0119",
+          "text": "Page 1 of 2",
+          "expected_region_id": "1-5",
+          "expected_type": "text"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0012",
+          "text": "STD code",
+          "expected_region_id": "1-247",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0035",
+          "text": "New Delhi address",
+          "expected_region_id": "1-197",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0055",
+          "text": "Premium amount",
+          "expected_region_id": "1-145",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0096",
+          "text": "Liability sentence fragment",
+          "expected_region_id": "1-51",
+          "expected_type": "text",
+          "review_set": "holdout"
+        },
+        {
+          "ocr_line_id": "p001_ocr_0106",
+          "text": "Value of CNG",
+          "expected_region_id": "1-30",
+          "expected_type": "text",
+          "review_set": "holdout"
+        }
+      ]
+    }
+  ]
+}

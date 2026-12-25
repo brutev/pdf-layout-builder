@@ -1,0 +1,357 @@
+{
+  "schema": "pdf-layout-builder/evidence-manifest/v1",
+  "note": "Selected records from the evidence manifest for samples/sample-policy.png, a fictional document. Scores are retrieval ranking signals, not probabilities.",
+  "documents": {
+    "fictional_sample": [
+      {
+        "field": "policy_uin",
+        "question": "What is the UIN of the insurance policy?",
+        "data_type": "identifier",
+        "required": false,
+        "preferred_section": "Policy",
+        "preferred_sections": [
+          "Policy"
+        ],
+        "fallback_sections": [
+          "Unknown",
+          "*"
+        ],
+        "status": "candidates_found",
+        "candidates": [
+          {
+            "block_id": "block_0017",
+            "label_block_id": "block_0015",
+            "evidence_block_ids": [
+              "block_0015",
+              "block_0017"
+            ],
+            "text": "UIN\nDEMO000RP0000V01",
+            "section": "Policy",
+            "matched_alias": "uin",
+            "alias_method": "exact",
+            "associated_value": "DEMO000RP0000V01",
+            "normalized_value": "DEMO000RP0000V01",
+            "page": 1,
+            "bbox_pixel": [
+              157.83,
+              782.95,
+              1068.1,
+              841.9
+            ],
+            "source_region_ids": [
+              "1-52",
+              "1-138",
+              "1-6",
+              "1-137",
+              "1-51"
+            ],
+            "source_ocr_line_ids": [
+              "p001_ocr_0014",
+              "p001_ocr_0015"
+            ],
+            "parent_cell_ids": [
+              "1-51"
+            ],
+            "parent_table_ids": [
+              "1-6"
+            ],
+            "docling_refs": [
+              "#/tables/0/data/table_cells/8",
+              "#/tables/0/data/table_cells/9"
+            ],
+            "native_pdf_refs": [],
+            "relationship": "same_row",
+            "temporal_role": "current_or_unspecified",
+            "score": 0.9743,
+            "score_components": {
+              "alias_match": 1.0,
+              "geometric_match": 0.899,
+              "section_match": 1.0,
+              "value_type": 1.0,
+              "ocr_confidence": 0.995,
+              "question_overlap": 1.0,
+              "previous_policy_penalty": 0.0
+            },
+            "fallback": false,
+            "rank": 1
+          }
+        ],
+        "rejected_candidates": [],
+        "fallback_used": false,
+        "conflicting_values": false,
+        "candidate_count_before_limit": 1
+      },
+      {
+        "field": "policy_number",
+        "question": "What is the policy number?",
+        "data_type": "identifier",
+        "required": true,
+        "preferred_section": "Policy",
+        "preferred_sections": [
+          "Policy"
+        ],
+        "fallback_sections": [
+          "Unknown",
+          "*"
+        ],
+        "status": "candidates_found",
+        "candidates": [
+          {
+            "block_id": "block_0009",
+            "label_block_id": "block_0006",
+            "evidence_block_ids": [
+              "block_0006",
+              "block_0009"
+            ],
+            "text": "Policy No\nDEMO/2025/000123",
+            "section": "Policy",
+            "matched_alias": "policy no.",
+            "alias_method": "exact",
+            "associated_value": "DEMO/2025/000123",
+            "normalized_value": "DEMO/2025/000123",
+            "page": 1,
+            "bbox_pixel": [
+              155.99,
+              580.3,
+              1046.08,
+              644.78
+            ],
+            "source_region_ids": [
+              "1-151",
+              "1-60",
+              "1-6",
+              "1-150",
+              "1-59"
+            ],
+            "source_ocr_line_ids": [
+              "p001_ocr_0006",
+              "p001_ocr_0007"
+            ],
+            "parent_cell_ids": [
+              "1-60",
+              "1-59"
+            ],
+            "parent_table_ids": [
+              "1-6"
+            ],
+            "docling_refs": [
+              "#/tables/0/data/table_cells/0",
+              "#/tables/0/data/table_cells/1"
+            ],
+            "native_pdf_refs": [],
+            "relationship": "same_row",
+            "temporal_role": "current_or_unspecified",
+            "score": 0.9455,
+            "score_components": {
+              "alias_match": 1.0,
+              "geometric_match": 0.942,
+              "section_match": 1.0,
+              "value_type": 1.0,
+              "ocr_confidence": 1.0,
+              "question_overlap": 0.0,
+              "previous_policy_penalty": 0.0
+            },
+            "fallback": false,
+            "rank": 1
+          },
+          {
+            "block_id": "block_0007",
+            "label_block_id": "block_0006",
+            "evidence_block_ids": [
+              "block_0006",
+              "block_0007"
+            ],
+            "text": "Policy No\n01/04/2025",
+            "section": "Policy",
+            "matched_alias": "policy no.",
+            "alias_method": "exact",
+            "associated_value": "01/04/2025",
+            "normalized_value": "01/04/2025",
+            "page": 1,
+            "bbox_pixel": [
+              155.99,
+              580.3,
+              2024.26,
+              644.78
+            ],
+            "source_region_ids": [
+              "1-151",
+              "1-60",
+              "1-6",
+              "1-57",
+              "1-148"
+            ],
+            "source_ocr_line_ids": [
+              "p001_ocr_0006",
+              "p001_ocr_0009"
+            ],
+            "parent_cell_ids": [
+              "1-60"
+            ],
+            "parent_table_ids": [
+              "1-6"
+            ],
+            "docling_refs": [
+              "#/tables/0/data/table_cells/0",
+              "#/tables/0/data/table_cells/3"
+            ],
+            "native_pdf_refs": [],
+            "relationship": "same_row",
+            "temporal_role": "current_or_unspecified",
+            "score": 0.895,
+            "score_components": {
+              "alias_match": 1.0,
+              "geometric_match": 0.74,
+              "section_match": 1.0,
+              "value_type": 1.0,
+              "ocr_confidence": 1.0,
+              "question_overlap": 0.0,
+              "previous_policy_penalty": 0.0
+            },
+            "fallback": false,
+            "rank": 2
+          }
+        ],
+        "rejected_candidates": [],
+        "fallback_used": false,
+        "conflicting_values": true,
+        "candidate_count_before_limit": 2
+      },
+      {
+        "field": "insured_person_name",
+        "question": "What is the name of the insured person?",
+        "data_type": "name",
+        "required": true,
+        "preferred_section": "Insured",
+        "preferred_sections": [
+          "Insured"
+        ],
+        "fallback_sections": [
+          "Unknown",
+          "*"
+        ],
+        "status": "candidates_found",
+        "candidates": [
+          {
+            "block_id": "block_0022",
+            "label_block_id": "block_0021",
+            "evidence_block_ids": [
+              "block_0021",
+              "block_0022"
+            ],
+            "text": "Insured Name\nASHA SAMPLE",
+            "section": "Insured",
+            "matched_alias": "insured name",
+            "alias_method": "exact",
+            "associated_value": "ASHA SAMPLE",
+            "normalized_value": "ASHA SAMPLE",
+            "page": 1,
+            "bbox_pixel": [
+              159.66,
+              1011.39,
+              932.3,
+              1061.13
+            ],
+            "source_region_ids": [
+              "1-48",
+              "1-134",
+              "1-133",
+              "1-5",
+              "1-132",
+              "1-47"
+            ],
+            "source_ocr_line_ids": [
+              "p001_ocr_0019",
+              "p001_ocr_0020"
+            ],
+            "parent_cell_ids": [
+              "1-47"
+            ],
+            "parent_table_ids": [
+              "1-5"
+            ],
+            "docling_refs": [
+              "#/tables/1/data/table_cells/0",
+              "#/tables/1/data/table_cells/1"
+            ],
+            "native_pdf_refs": [],
+            "relationship": "same_row",
+            "temporal_role": "current_or_unspecified",
+            "score": 0.9935,
+            "score_components": {
+              "alias_match": 1.0,
+              "geometric_match": 0.974,
+              "section_match": 1.0,
+              "value_type": 1.0,
+              "ocr_confidence": 0.999,
+              "question_overlap": 1.0,
+              "previous_policy_penalty": 0.0
+            },
+            "fallback": false,
+            "rank": 1
+          },
+          {
+            "block_id": "block_0023",
+            "label_block_id": "block_0021",
+            "evidence_block_ids": [
+              "block_0021",
+              "block_0023"
+            ],
+            "text": "Insured Name\nEmail",
+            "section": "Insured",
+            "matched_alias": "insured name",
+            "alias_method": "exact",
+            "associated_value": "Email",
+            "normalized_value": "Email",
+            "page": 1,
+            "bbox_pixel": [
+              155.99,
+              1011.39,
+              431.28,
+              1166.14
+            ],
+            "source_region_ids": [
+              "1-48",
+              "1-134",
+              "1-133",
+              "1-5",
+              "1-44",
+              "1-128"
+            ],
+            "source_ocr_line_ids": [
+              "p001_ocr_0019",
+              "p001_ocr_0023"
+            ],
+            "parent_cell_ids": [],
+            "parent_table_ids": [
+              "1-5"
+            ],
+            "docling_refs": [
+              "#/tables/1/data/table_cells/0",
+              "#/tables/1/data/table_cells/4"
+            ],
+            "native_pdf_refs": [],
+            "relationship": "same_column",
+            "temporal_role": "current_or_unspecified",
+            "score": 0.9472,
+            "score_components": {
+              "alias_match": 1.0,
+              "geometric_match": 0.789,
+              "section_match": 1.0,
+              "value_type": 1.0,
+              "ocr_confidence": 1.0,
+              "question_overlap": 1.0,
+              "previous_policy_penalty": 0.0
+            },
+            "fallback": false,
+            "rank": 2
+          }
+        ],
+        "rejected_candidates": [],
+        "fallback_used": false,
+        "conflicting_values": true,
+        "candidate_count_before_limit": 2
+      }
+    ]
+  }
+}

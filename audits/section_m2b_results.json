@@ -1,0 +1,255 @@
+{
+  "sample_size": 122,
+  "per_section": {
+    "Insurer": {
+      "support": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Policy": {
+      "support": 22,
+      "precision": 0.9411764705882353,
+      "recall": 0.7272727272727273,
+      "f1": 0.8205128205128205
+    },
+    "Insured": {
+      "support": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "Vehicle": {
+      "support": 25,
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1": 0.9795918367346939
+    },
+    "Premium / IDV": {
+      "support": 27,
+      "precision": 1.0,
+      "recall": 0.7407407407407407,
+      "f1": 0.851063829787234
+    },
+    "Nominee": {
+      "support": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    }
+  },
+  "micro_precision": 0.9848484848484849,
+  "micro_recall": 0.8227848101265823,
+  "unknown_abstention_accuracy": 0.9767441860465116,
+  "confusion_matrix": {
+    "Insurer": {
+      "Insurer": 2,
+      "Policy": 0,
+      "Insured": 0,
+      "Vehicle": 0,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 0,
+      "Ambiguous": 0
+    },
+    "Policy": {
+      "Insurer": 0,
+      "Policy": 16,
+      "Insured": 0,
+      "Vehicle": 0,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 6,
+      "Ambiguous": 0
+    },
+    "Insured": {
+      "Insurer": 0,
+      "Policy": 0,
+      "Insured": 3,
+      "Vehicle": 0,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 0,
+      "Ambiguous": 0
+    },
+    "Vehicle": {
+      "Insurer": 0,
+      "Policy": 0,
+      "Insured": 0,
+      "Vehicle": 24,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 1,
+      "Ambiguous": 0
+    },
+    "Premium / IDV": {
+      "Insurer": 0,
+      "Policy": 0,
+      "Insured": 0,
+      "Vehicle": 0,
+      "Premium / IDV": 20,
+      "Nominee": 0,
+      "Unknown": 7,
+      "Ambiguous": 0
+    },
+    "Nominee": {
+      "Insurer": 0,
+      "Policy": 0,
+      "Insured": 0,
+      "Vehicle": 0,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 0,
+      "Ambiguous": 0
+    },
+    "Unknown": {
+      "Insurer": 0,
+      "Policy": 1,
+      "Insured": 0,
+      "Vehicle": 0,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 42,
+      "Ambiguous": 0
+    },
+    "Ambiguous": {
+      "Insurer": 0,
+      "Policy": 0,
+      "Insured": 0,
+      "Vehicle": 0,
+      "Premium / IDV": 0,
+      "Nominee": 0,
+      "Unknown": 0,
+      "Ambiguous": 0
+    }
+  },
+  "latency": {
+    "policy": {
+      "blocks": 129,
+      "classified": 53,
+      "ambiguous": 0,
+      "unknown": 76,
+      "model_calls": 14,
+      "model_inference_seconds": 1.322,
+      "classification_seconds": 1.339,
+      "model_initialization_seconds": 2.619
+    },
+    "small": {
+      "blocks": 105,
+      "classified": 28,
+      "ambiguous": 0,
+      "unknown": 77,
+      "model_calls": 22,
+      "model_inference_seconds": 2.136,
+      "classification_seconds": 2.151,
+      "model_initialization_seconds": 2.624
+    }
+  },
+  "errors": [
+    {
+      "document": "policy",
+      "block_id": "block_0023",
+      "expected": "Policy",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "policy",
+      "block_id": "block_0027",
+      "expected": "Policy",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "policy",
+      "block_id": "block_0104",
+      "expected": "Policy",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "policy",
+      "block_id": "block_0105",
+      "expected": "Policy",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0041",
+      "expected": "Policy",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0075",
+      "expected": "Policy",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0071",
+      "expected": "Vehicle",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0049",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0088",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0089",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0090",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0091",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0095",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0096",
+      "expected": "Premium / IDV",
+      "predicted": "Unknown",
+      "text": "[redacted: private source document]"
+    },
+    {
+      "document": "small",
+      "block_id": "block_0037",
+      "expected": "Unknown",
+      "predicted": "Policy",
+      "text": "[redacted: private source document]"
+    }
+  ]
+}

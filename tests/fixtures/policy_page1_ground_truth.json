@@ -1,0 +1,23 @@
+{
+  "source": "private policy scan (not included), page 1, rendered at 200 DPI (807 x 1075 pixels)",
+  "review": "Manually transcribed from the displayed source image; only legible headings and labels are included.",
+  "samples": [
+    {"id": "insurer", "bbox_pixel": [184, 22, 517, 54], "text": "The Oriental Insurance Company Limited"},
+    {"id": "document_title", "bbox_pixel": [49, 90, 539, 118], "text": "MOTOR INSURANCE CERTIFICATE CUM POLICY SCHEDULE"},
+    {"id": "policy_type", "bbox_pixel": [49, 116, 398, 140], "text": "PRIVATE CAR PACKAGE POLICY - ZONE A"},
+    {"id": "policy_label", "bbox_pixel": [49, 179, 134, 202], "text": "Policy No"},
+    {"id": "agent_heading", "bbox_pixel": [51, 388, 171, 409], "text": "Agent/Broker Details"},
+    {"id": "period_label", "bbox_pixel": [49, 497, 153, 518], "text": "Period of Insurance"},
+    {"id": "vehicle_heading", "bbox_pixel": [319, 589, 488, 615], "text": "Particulars of Insured Vehicle"},
+    {"id": "registration_label", "bbox_pixel": [49, 615, 157, 650], "text": "Registration Mark & Place"},
+    {"id": "engine_chassis_label", "bbox_pixel": [167, 615, 250, 650], "text": "Engine No. & Chassis No."},
+    {"id": "make_model_label", "bbox_pixel": [282, 627, 396, 652], "text": "Make - Model"},
+    {"id": "body_label", "bbox_pixel": [396, 616, 480, 640], "text": "Type Of Body"},
+    {"id": "use_heading", "bbox_pixel": [51, 708, 176, 731], "text": "Limitations as to use:"},
+    {"id": "liability_heading", "bbox_pixel": [46, 846, 147, 870], "text": "Limit of Liability:"},
+    {"id": "idv_heading", "bbox_pixel": [318, 924, 487, 949], "text": "Insured's Declared Value"},
+    {"id": "vehicle_label", "bbox_pixel": [60, 943, 154, 966], "text": "For the Vehicle"},
+    {"id": "trailers_label", "bbox_pixel": [189, 943, 263, 966], "text": "For Trailers"},
+    {"id": "total_label", "bbox_pixel": [665, 943, 739, 966], "text": "Total Value"}
+  ]
+}
